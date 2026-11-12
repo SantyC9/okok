@@ -1,0 +1,6 @@
+interface:
+  display_name: "Fish a Brainrot Environment"
+  short_description: "Block terraces, coastal assets and dry aquariums"
+  default_prompt: "Use $fish-brainrot-environment to improve the requested map area against the current references while preserving gameplay access."
+policy:
+  allow_implicit_invocation: true

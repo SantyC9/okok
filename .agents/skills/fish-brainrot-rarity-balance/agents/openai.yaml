@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fish a Brainrot Rarity Balance"
+  short_description: "Re-sort or rebalance the rarities of the 443 models"
+policy:
+  allow_implicit_invocation: true

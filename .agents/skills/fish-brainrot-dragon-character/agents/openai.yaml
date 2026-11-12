@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fish a Brainrot Dragon Character"
+  short_description: "Build, refine or rebuild aquatic Brainrot characters (Felice v5 style)"
+policy:
+  allow_implicit_invocation: true

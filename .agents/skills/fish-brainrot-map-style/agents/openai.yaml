@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fish a Brainrot Map Style"
+  short_description: "Build, restyle or fix the map in Studio (hills, cliffs, shops, trees)"
+policy:
+  allow_implicit_invocation: true

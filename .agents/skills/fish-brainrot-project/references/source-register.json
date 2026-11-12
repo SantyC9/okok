@@ -1,0 +1,124 @@
+{
+  "compiled_date": "2026-10-07",
+  "notes": [
+    {
+      "note": "00 - START HERE.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/00 - START HERE.md",
+      "role": "Navigation; older pilot holds are superseded",
+      "sha256": "4d477dbdb2e18f0c00f3f2b25b018e09ea6245ef3e90930432787df932b97df2",
+      "modified_utc": "2026-10-05T15:18:33.432523+00:00"
+    },
+    {
+      "note": "01 - Master Design.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/01 - Master Design.md",
+      "role": "Product loop, collection identity and intended design",
+      "sha256": "f2d91e3b05971d96f6a3bbee1a911fddc2b09a0ca621ee4545e4aad2f728e4cb",
+      "modified_utc": "2026-10-05T13:48:53.770141+00:00"
+    },
+    {
+      "note": "02 - Development Status.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/02 - Development Status.md",
+      "role": "Implementation checkpoints; check later Status sections",
+      "sha256": "63af67da313164d31502d2c9e52daa5b9556ea2d9ae339721c2ac1c42f426015",
+      "modified_utc": "2026-10-06T12:01:55.928621+00:00"
+    },
+    {
+      "note": "03 - Codex Handoff.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/03 - Codex Handoff.md",
+      "role": "Architecture and historical continuation/verification",
+      "sha256": "a9f19497dfc03a8e7f20a82344f270acb6315a6d33acaccf16e7a172e3a97022",
+      "modified_utc": "2026-10-06T12:01:55.929132+00:00"
+    },
+    {
+      "note": "04 - Architecture.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/04 - Architecture.md",
+      "role": "Services, authoritative records, Tools, networking and data",
+      "sha256": "485581cc0deec023602d81647b50158ad1acac40e087397689c5d7199150ca60",
+      "modified_utc": "2026-10-05T13:48:53.792519+00:00"
+    },
+    {
+      "note": "05 - Fishing System.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/05 - Fishing System.md",
+      "role": "Casting/interception; later three-catch and loading reports supersede old caps",
+      "sha256": "2e852556e59889704734f6419194a866ffc918f3b3d2e4d243d1ae728dc5de0b",
+      "modified_utc": "2026-10-05T13:48:53.799152+00:00"
+    },
+    {
+      "note": "06 - Aquarium and Progression.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/06 - Aquarium and Progression.md",
+      "role": "Free feeding, age readiness, slots, local upgrades and ownership",
+      "sha256": "057c0c817653fe9410907b0df4dd47a4545803e27fac30acb2834993b469fa80",
+      "modified_utc": "2026-10-05T13:48:53.805789+00:00"
+    },
+    {
+      "note": "07 - Brainrots and Rarities.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/07 - Brainrots and Rarities.md",
+      "role": "Rarity/specimen rules; six-species statements are historical",
+      "sha256": "55a2a58d37d4299789053e6dfb47a0c8cbb7f3cd3696d93960b8e9b0e46cdc5a",
+      "modified_utc": "2026-10-06T09:07:59.683293+00:00"
+    },
+    {
+      "note": "08 - Economy.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/08 - Economy.md",
+      "role": "Weight-normalized rates, benchmark, prices and storage",
+      "sha256": "446137de445f9b50d5421b2cc10682c1672340a5f03a0e9b299c6dc2676b436d",
+      "modified_utc": "2026-10-05T13:48:53.819339+00:00"
+    },
+    {
+      "note": "09 - Bugs.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/09 - Bugs.md",
+      "role": "Reported defects and open acceptance; recheck old audit findings",
+      "sha256": "501a40a912605368d6deb42ae23a2151061f1195fe53958e69aeae0b65220993",
+      "modified_utc": "2026-10-05T13:48:53.825473+00:00"
+    },
+    {
+      "note": "10 - Testing.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/10 - Testing.md",
+      "role": "Evidence categories, rejection/lifecycle tests and limitations",
+      "sha256": "0082f034429c44207869a0dd67488ca96633f9e850a3712f9dbead7edc8362d7",
+      "modified_utc": "2026-10-06T09:07:59.693401+00:00"
+    },
+    {
+      "note": "11 - Decisions.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/11 - Decisions.md",
+      "role": "Accepted decisions and scope-specific historical overrides",
+      "sha256": "155e55377b5784f7f643a1cb88b376a837e6a4db9da26d0a9ded518625740d23",
+      "modified_utc": "2026-10-05T13:48:53.838722+00:00"
+    },
+    {
+      "note": "12 - Future Ideas.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/12 - Future Ideas.md",
+      "role": "Unapproved proposals; no automatic implementation",
+      "sha256": "862a79e139d1f4f0956ff5431670238de1ae6a91a1aaf454fc6e38307f09c208",
+      "modified_utc": "2026-10-05T13:48:53.845601+00:00"
+    },
+    {
+      "note": "13 - Work Log and Art Direction.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/13 - Work Log and Art Direction.md",
+      "role": "Chronology, reference roles, source mapping and art supersessions",
+      "sha256": "c60b3452220a633d18c0b577d06cfe1b765aa09a8a542c87a9feb6a11f6bd44a",
+      "modified_utc": "2026-10-06T12:01:55.930150+00:00"
+    },
+    {
+      "note": "14 - Model Production and Source Labels.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/14 - Model Production and Source Labels.md",
+      "role": "Current model provenance, recovery and premium/animation checkpoints",
+      "sha256": "7f4880aa4b2ffb1b8b9d7542f9e06e319b5552b3be5f4ac9061033adc4961f73",
+      "modified_utc": "2026-10-06T12:01:55.930670+00:00"
+    },
+    {
+      "note": "Status.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/Status.md",
+      "role": "Latest top-level map and premium/model checkpoints",
+      "sha256": "681475e9d4c372939d332142b3e0563c36187e4890384a13c8703c15bbc03da2",
+      "modified_utc": "2026-10-07T11:43:55.932768+00:00"
+    },
+    {
+      "note": "Handoff.md",
+      "path": "C:/Users/User/Downloads/GPT/CHAT GPT/Fish a Brainrot/Handoff.md",
+      "role": "Continuation evidence; latest block-terrain section is currently appended near the end",
+      "sha256": "fe2d09885673cfb5734735b27646121634115d21ecd40dad862a3631d6452848",
+      "modified_utc": "2026-10-07T11:43:55.941127+00:00"
+    }
+  ]
+}

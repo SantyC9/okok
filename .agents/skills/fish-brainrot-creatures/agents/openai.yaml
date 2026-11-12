@@ -1,0 +1,6 @@
+interface:
+  display_name: "Fish a Brainrot Creatures"
+  short_description: "Source identities, Blender assets, motion and shine"
+  default_prompt: "Use $fish-brainrot-creatures to refine or integrate the requested characters using their source identities and current art standard."
+policy:
+  allow_implicit_invocation: true

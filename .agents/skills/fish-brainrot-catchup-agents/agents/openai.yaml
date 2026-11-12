@@ -1,0 +1,5 @@
+interface:
+  display_name: "fish-brainrot-catchup"
+  short_description: "Briefing on Graphify and Obsidian changes at the start of a chat"
+policy:
+  allow_implicit_invocation: true

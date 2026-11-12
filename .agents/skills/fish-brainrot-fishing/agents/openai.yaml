@@ -1,0 +1,6 @@
+interface:
+  display_name: "Fish a Brainrot Fishing"
+  short_description: "Casting, three-fish hauls, attachment and loading"
+  default_prompt: "Use $fish-brainrot-fishing to fix or extend the fishing flow while preserving the accepted motion and catch contracts."
+policy:
+  allow_implicit_invocation: true
