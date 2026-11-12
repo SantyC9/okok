@@ -10,3 +10,6 @@ approval requirements. Mention a missing tool or file if it blocks the workflow.
 For a message containing only `/skills`, list available skill names from
 `.agents/skills/`. Accept a search term after `/skills` to narrow the list.
 These shortcuts are prompts sent in chat.
+
+For LihFolk v2.5.0 skill names and vault paths, read
+.agents/skills/ask-lihfolk/references/pack.md when working with the LihFolk pack.
